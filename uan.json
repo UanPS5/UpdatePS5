@@ -1,5 +1,6 @@
 {
   "name": "Uan",
+  "icons_url": "icons.json",
   "payloads": [
     {
       "id": "kstuff-ng-p2k",
@@ -14,6 +15,7 @@
       "author": "Pharaoh2k",
       "details_url": "https://raw.githubusercontent.com/Pharaoh2k/kstuff-ng-p2k/main/README.md",
       "source": "https://github.com/Pharaoh2k/kstuff-ng-p2k/releases"
+  	  "icon_key": "3b36ccc3ede9cf0aed3baea3cddc67d1df892ce9ef5a14104e275ef920270dd1"
     },
     {
       "id": "kstuff-ng-14xx",
@@ -28,6 +30,7 @@
       "author": "EchoStretch",
       "details_url": "https://raw.githubusercontent.com/EchoStretch/kstuff-ng/refs/heads/main/README.md",
       "source": "https://github.com/EchoStretch/kstuff-ng/releases"
+  	  "icon_key": "49cd69ed47b304e678b1d86fea32a13c895885c29d985e2cde3ea9effb4715d2"
     },
     {
       "id": "elnino-autoloader-eymenhuda",
@@ -42,6 +45,7 @@
       "author": "eymenhuda",
       "details_url": "https://raw.githubusercontent.com/eymenhuda/elnino-autoloader/refs/heads/main/README.md",
       "source": "https://github.com/eymenhuda/elnino-autoloader/releases"
+  	  "icon_key": "fbe668980444b6b676a19a58eaaf6a98891cc89134291d74bf88b86f06593dd8"
     }
   ]
 }
