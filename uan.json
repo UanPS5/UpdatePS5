@@ -1,0 +1,47 @@
+{
+  "name": "Uan",
+  "payloads": [
+    {
+      "id": "kstuff-ng-p2k",
+      "name": "kstuff-ng-p2k",
+      "filename": "kstuff-ng-p2k-1.06.3.elf",
+      "url": "https://github.com/Pharaoh2k/kstuff-ng-p2k/releases/download/v1.06-p2k.3/kstuff-ng-p2k-1.06.3.elf",
+      "description": "Unified PS5 1.00-14.42 kstuff-ng-p2k build (FPKG, FSELF, Rest Mode, ASLR disabled on 1.00-14.42, early-access 14.xx fixes).",
+      "version": "v1.06-p2k.3",
+      "last_update": "2026-12-29",
+      "category": "Kernel Exploit",
+      "checksum": "1d159290460f1701d7f35a5871ed5e28db05f7d7f0705471a773aa7a2da05a3d",
+      "author": "Pharaoh2k",
+      "details_url": "https://raw.githubusercontent.com/Pharaoh2k/kstuff-ng-p2k/main/README.md",
+      "source": "https://github.com/Pharaoh2k/kstuff-ng-p2k/releases"
+    },
+    {
+      "id": "kstuff-ng-14xx",
+      "name": "kstuff-ng 14.xx",
+      "filename": "kstuff-14xx.elf",
+      "url": "https://github.com/EchoStretch/kstuff-ng/releases/download/v1.06/kstuff-14xx.elf",
+      "description": "kstuff-ng oficial para firmware 14.00–14.42, con soporte FPKG.",
+      "version": "v1.06",
+      "last_update": "2026-12-26",
+      "category": "Kernel Exploit",
+      "checksum": "4774ca67f714d2ea2e26b7cd24f59ea949ecf51ecd3545908e84b903046df002",
+      "author": "EchoStretch",
+      "details_url": "https://raw.githubusercontent.com/EchoStretch/kstuff-ng/refs/heads/main/README.md",
+      "source": "https://github.com/EchoStretch/kstuff-ng/releases"
+    },
+    {
+      "id": "elnino-autoloader-eymenhuda",
+      "name": "ElNino autoloader (eymenhuda)",
+      "filename": "eymenhuda-elninoautoloader.elf",
+      "url": "https://github.com/eymenhuda/elnino-autoloader/releases/download/elnino-v1.0.7/eymenhuda-elninoautoloader.elf",
+      "description": "Autoloader sin conexión para 14.00–14.42: instala un icono en la pantalla de inicio que lanza el jailbreak ElNino y después tus payloads de autoload.txt (o el Payload Manager que lleva dentro).",
+      "version": "elnino-v1.0.7",
+      "last_update": "2026-12-27",
+      "category": "Sistema y Jailbreak",
+      "checksum": "43b17b3bb177713469310ce7c7891b03273a78bf4c33eb5971d2440b1b028e81",
+      "author": "eymenhuda",
+      "details_url": "https://raw.githubusercontent.com/eymenhuda/elnino-autoloader/refs/heads/main/README.md",
+      "source": "https://github.com/eymenhuda/elnino-autoloader/releases"
+    }
+  ]
+}
